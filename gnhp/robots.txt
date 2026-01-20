@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gnhp1.netlify.app/sitemap.xml
+
